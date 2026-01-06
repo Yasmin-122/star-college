@@ -2,6 +2,8 @@
    margin: 0;
    padding: 0;
    box-sizing: border-box;
+   font-size:20px;
+   line-height: 1.5;
 }
 
 nav {
@@ -10,6 +12,7 @@ nav {
    align-items: center;
    padding: 10px 40px;
    background-color: rgb(33, 26, 96);
+   margin-bottom: 10px;
 }
 nav ul {
    list-style: none;
@@ -33,4 +36,29 @@ nav ul li a {
 nav ul li a:hover{
    font-size: 21px;
 color: rgb(226, 74, 125);
+}
+
+.sect-1 {
+   text-align: center;
+   background-color: palevioletred ;
+   color: #fff;
+}
+
+h1{
+   font-size: 50px;
+   padding: 10px;
+}
+button {
+   padding: 6px;
+   margin: 10px;
+   background-color:  rgb(33, 26, 96);
+   border: none;
+   border-radius: 5px;
+   color:#fff;
+}
+.sect-1 p {
+   margin-left: 150px;
+   margin-right: 150px;
+   padding: 10px;
+   
 }
